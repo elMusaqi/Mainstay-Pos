@@ -1,0 +1,6 @@
+{
+  "name": "Mainstay Drink POS",
+  "description": "Mainstay Drink POS - Customer Self-Order & Management System",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
